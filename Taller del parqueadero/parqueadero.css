@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 1.8rem;
+    font-weight: 600;
+}
+
+.campo {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #34495e;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2980b9;
+    box-shadow: 0 0 0 2px rgba(4, 209, 224, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #7a09d6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+button:hover {
+    background-color: #219653;
+}
+
+#resultado, #cambio {
+    margin-top: 1.5rem;
+    padding: 1.2rem;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498db;
+}
+
+#resultado h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+#resultado p, #cambio p, #cambio li {
+    color: #2d3436;
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+#cambio ul {
+    margin-left: 1.5rem;
+    margin-top: 0.8rem;
+}
+
+.error {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #ffebee;
+    border-left: 4px solid #e74c3c;
+    color: #c0392b;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.oculto {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 1.5rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+}

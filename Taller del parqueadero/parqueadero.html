@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Parqueadero</title>
+    <link rel="stylesheet" href="parqueadero.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h2>Sistema de Control y Pago de Parqueadero</h2>
+
+        <div class="campo">
+            <label>Tipo de vehículo:</label>
+            <select id="tipoVehiculo">
+                <option value="">Seleccione</option>
+                <option value="automovil">Automóvil</option>
+                <option value="moto">Moto</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label>Placa del vehículo:</label>
+            <input type="text" id="placa" placeholder="Ej: ABC123 o ABC12">
+        </div>
+
+        <div class="campo">
+            <label>Fecha y hora de ingreso:</label>
+            <input type="datetime-local" id="ingreso">
+        </div>
+
+        <div class="campo">
+            <label>Fecha y hora de salida:</label>
+            <input type="datetime-local" id="salida">
+        </div>
+
+        <button onclick="procesar()">Calcular valor a pagar</button>
+
+        <div id="resultado"></div>
+
+        <div id="pagoSeccion" class="oculto">
+            <div class="campo">
+                <label>Monto entregado por el cliente:</label>
+                <input type="number" id="montoPagado" min="0" placeholder="Ingrese el valor">
+            </div>
+            <button onclick="calcularCambio()">Calcular cambio</button>
+        </div>
+
+        <div id="cambio"></div>
+    </div>
+
+    <script src="parqueadero.js"></script>
+</body>
+</html>
